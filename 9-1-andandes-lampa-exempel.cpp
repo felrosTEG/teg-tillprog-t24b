@@ -15,7 +15,7 @@ void setup() {
 }
 
 void loop() {
-    ledcWrite(RED_PIN, red);
+    chledcWrite(RED_PIN, red);
     delay(10);
     red -= 1;
     if(red == 0){
